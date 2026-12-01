@@ -1,0 +1,53 @@
+---
+// stylesheet
+import "../styles/global.css";
+
+// components
+import BaseHead from "../components/global/BaseHead.astro";
+import Wrapper from "../components/global/Wrapper.astro";
+import NavBar from "../components/global/Navigation.astro";
+import Footer from "../components/global/Footer.astro";
+
+// props
+const {
+  title = "V. Mathan Raj | Python Developer | IT Professional Portfolio",
+  description = "Explore the portfolio of V. Mathan Raj, a B.Sc Computer Science graduate with experience in UI/UX design and AI-powered Python application development. Open to entry-level IT opportunities.",
+  titleTemplate,
+  siteName,
+  ogImage,
+  twitterSite,
+  themeColor = "#EBE9E1",
+  locale,
+  ...seoProps 
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth bg-[#EBE9E1] text-[#1A1917] selection:bg-[#E43D12] selection:text-[#EBE9E1]">
+	<BaseHead 
+		title={title}
+      	description={description}
+      	titleTemplate={titleTemplate}
+    	siteName={siteName}
+      	ogImage={ogImage}
+      	twitterSite={twitterSite}
+      	themeColor={themeColor}
+      	locale={locale}
+      	{...seoProps}
+	/>
+	<body 
+		class="min-h-screen bg-[#EBE9E1] text-[#1A1917] overflow-x-hidden font-mono antialiased box-border">
+		
+		<!-- Subtle minimal paper texture -->
+		<div class="noise-[67,22,25] fixed inset-0 pointer-events-none opacity-[0.06] z-0"></div>
+
+		<!-- Wrapper component -->
+		<Wrapper>
+			<NavBar />
+			<main class="flex flex-col xl:gap-40 lg:gap-32 gap-20 relative z-10 pt-4">
+				<slot />
+			</main>
+			<Footer />
+		</Wrapper>
+	</body>
+</html>

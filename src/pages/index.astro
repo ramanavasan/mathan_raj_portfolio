@@ -1,0 +1,43 @@
+---
+// layout
+import Layout from '../layouts/Layout.astro';
+
+// components
+import Hero from '../components/sections/home/Hero.astro';
+import About from '../components/sections/home/About.astro';
+import Skills from '../components/sections/home/Skills.astro';
+import FeaturedProject from '../components/sections/home/FeaturedProject.astro';
+import Experience from '../components/sections/home/Experience.astro';
+import Education from '../components/sections/home/Education.astro';
+import RecruiterSection from '../components/sections/home/RecruiterSection.astro';
+import Contact from '../components/sections/home/Contact.astro';
+---
+
+<Layout 
+    title="V. Mathan Raj | Python Developer | IT Professional Portfolio"
+    description="Explore the portfolio of V. Mathan Raj, a B.Sc Computer Science graduate with experience in UI/UX design and AI-powered Python application development. Open to entry-level IT opportunities."
+>
+    <!-- 01. Hero Section -->
+    <Hero />
+
+    <!-- 02. About Me Section -->
+    <About />
+
+    <!-- 03. Technical Skills Section -->
+    <Skills />
+
+    <!-- 04. Featured Project Section -->
+    <FeaturedProject />
+
+    <!-- 05. Internship Experience Section -->
+    <Experience />
+
+    <!-- 06. Education Section -->
+    <Education />
+
+    <!-- 07. Open To Work - Recruiter Section -->
+    <RecruiterSection />
+
+    <!-- 08. Contact Section -->
+    <Contact />
+</Layout>

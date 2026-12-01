@@ -1,0 +1,22 @@
+---
+// layout
+import Layout from "../layouts/Layout.astro";
+
+// components
+import About from "../components/sections/home/About.astro";
+import Experience from "../components/sections/home/Experience.astro";
+import Education from "../components/sections/home/Education.astro";
+import RecruiterSection from "../components/sections/home/RecruiterSection.astro";
+---
+
+<Layout 
+    title="About Me | V. Mathan Raj"
+    description="Learn more about V. Mathan Raj, B.Sc Computer Science graduate, Python developer, manual testing enthusiast, and UI/UX design intern."
+>
+    <div class="pt-8">
+        <About />
+        <Experience />
+        <Education />
+        <RecruiterSection />
+    </div>
+</Layout>

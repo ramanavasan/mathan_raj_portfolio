@@ -1,0 +1,115 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+
+// assets - Mathan Raj's photo (1st image for first page/hero)
+import mathanImg from "../../../assets/images/hero_mathan.jpg";
+---
+
+<section id="home" class="min-h-[85vh] flex flex-col justify-center pt-8 md:pt-14 pb-12">
+    <Container variant={"xl"} class="flex flex-col gap-8">
+        <!-- Top Intro Tagline -->
+        <p class="font-mono text-15 md:text-18 text-[#2C2A26] max-w-xl leading-relaxed tracking-wide">
+            Hey there! I specialize in Python application development, manual software testing, and building AI-powered digital solutions.
+        </p>
+
+        <!-- Main Hero Grid Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <!-- Left: Available for work badge, giant name, Resume Box with View/Download -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-5">
+                <!-- Open to work badge with accent glowing indicator -->
+                <div class="border-2 border-[#1A1917] px-5 py-2 font-mono text-13 md:text-14 uppercase tracking-widest text-[#1A1917] font-bold bg-[#F5F3ED] flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full animate-ping" style="background-color: var(--color-accent);"></span>
+                    <span class="w-2 h-2 rounded-full -ml-4.5" style="background-color: var(--color-accent);"></span>
+                    <span>OPEN TO WORK</span>
+                </div>
+
+                <!-- Giant Grunge Headline -->
+                <h1 class="font-grunge uppercase tracking-tight text-[#1A1917] leading-[0.9] text-72 sm:text-96 md:text-128 xl:text-150">
+                    V. MATHAN<br/>RAJ
+                </h1>
+
+                <!-- Subtitle / Title with dynamic accent left border -->
+                <div class="border-l-4 pl-4 py-1" style="border-color: var(--color-accent);">
+                    <p class="font-mono text-14 md:text-16 font-semibold text-[#2C2A26]">
+                        Aspiring IT Professional &bull; Python Developer &bull; Software Testing Enthusiast
+                    </p>
+                    <p class="font-mono text-12 text-[#57544D] mt-1">
+                        📍 Madurai, Tamil Nadu, India &bull; mathanraj9351@gmail.com
+                    </p>
+                </div>
+
+                <!-- Resume Box: Left side has Resume like photo, Right side has View and Download buttons -->
+                <div class="w-full p-4 border-2 border-[#1A1917]/20 bg-[#F5F3ED] flex flex-col sm:flex-row items-center justify-between gap-4 mt-2">
+                    <!-- Left Side: Resume Preview Thumbnail (Like Photo) -->
+                    <div class="flex items-center gap-3.5 w-full sm:w-auto">
+                        <!-- Miniature Document Preview "Like Photo" -->
+                        <a 
+                            href="/resume.pdf" 
+                            target="_blank" 
+                            class="relative shrink-0 block w-14 h-18 bg-white text-[#1A1917] p-2 shadow-sm border border-[#1A1917]/30 rounded-sm hover:scale-105 transition-transform group/thumb" 
+                            title="Click to view full resume"
+                        >
+                            <!-- Document Folded Corner -->
+                            <div class="absolute top-0 right-0 w-3 h-3 bg-[#EBE9E1] border-b border-l border-[#1A1917]/30"></div>
+                            <!-- Mock Resume Header & Lines -->
+                            <div class="w-7 h-1.5 bg-[#1A1917] mb-1"></div>
+                            <div class="w-9 h-1 bg-[#57544D] mb-1.5"></div>
+                            <div class="w-full h-0.5 bg-[#D8D5CB] mb-0.5"></div>
+                            <div class="w-full h-0.5 bg-[#D8D5CB] mb-0.5"></div>
+                            <div class="w-4/5 h-0.5 bg-[#D8D5CB] mb-1"></div>
+                            <div class="w-full h-0.5 bg-[#D8D5CB] mb-0.5"></div>
+                            <div class="w-3/4 h-0.5 bg-[#D8D5CB]"></div>
+                            <span class="absolute bottom-1 right-1 text-[8px] font-mono font-bold bg-[#E43D12] text-[#EBE9E1] px-1 leading-none py-0.5">PDF</span>
+                        </a>
+
+                        <!-- Resume Label -->
+                        <div class="flex flex-col">
+                            <span class="font-grunge text-20 text-[#1A1917] uppercase tracking-wider">OFFICIAL RESUME</span>
+                            <span class="font-mono text-12 text-[#57544D]">V. Mathan Raj &bull; B.Sc CS (2026)</span>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: View and Download Buttons -->
+                    <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+                        <a 
+                            href="/resume.pdf" 
+                            target="_blank" 
+                            class="flex-1 sm:flex-none font-grunge text-18 md:text-20 px-5 py-2 border-2 border-[#1A1917] bg-transparent text-[#1A1917] hover-bg-accent uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                            View
+                        </a>
+                        <a 
+                            href="/resume.pdf" 
+                            download="V_Mathan_Raj_Resume.pdf" 
+                            class="flex-1 sm:flex-none font-grunge text-18 md:text-20 px-5 py-2 border-2 border-[#E43D12] bg-accent uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer shadow-accent hover:opacity-90"
+                        >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Secondary Project Link -->
+                <div class="flex items-center gap-4 pt-1">
+                    <a 
+                        href="#projects" 
+                        class="font-mono text-13 uppercase font-semibold text-[#57544D] hover-text-accent flex items-center gap-1.5 transition-colors"
+                    >
+                        <span>Explore Featured Project</span>
+                        <span class="text-accent">↓</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Photo Container matching Image 2 -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="w-full max-w-md lg:max-w-none aspect-[4/5] sm:max-h-[500px]">
+                    <ImageContainer src={mathanImg} alt="V. Mathan Raj - Portfolio" />
+                </div>
+            </div>
+        </div>
+    </Container>
+</section>

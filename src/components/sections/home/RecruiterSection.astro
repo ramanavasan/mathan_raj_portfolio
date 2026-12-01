@@ -1,0 +1,78 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+
+const targetRoles = [
+    { title: "Technical Support Engineer", type: "Target / Zoho", icon: "🛠️" },
+    { title: "Python Developer", type: "Fresher", icon: "🐍" },
+    { title: "Software Testing", type: "Fresher", icon: "🔍" },
+    { title: "Manual Testing & QA", type: "Fresher", icon: "📋" }
+];
+---
+
+<section id="recruiter" class="py-14 border-t border-b border-[#1A1917]/15 bg-[#E4E1D6]/75 relative overflow-hidden">
+    <Container variant={'xl'} class="flex flex-col gap-10 items-center text-center relative z-10">
+        <!-- Availability Badge -->
+        <div class="inline-flex items-center gap-3 px-4 py-2 border-2 border-[#1A1917] bg-[#EBE9E1] text-[#1A1917] text-13 font-mono font-bold tracking-wider">
+            <span class="w-3 h-3 rounded-full animate-ping" style="background-color: var(--color-accent);"></span>
+            <span class="w-2 h-2 rounded-full -ml-4.5" style="background-color: var(--color-accent);"></span>
+            <span>AVAILABLE IMMEDIATELY FOR FULL-TIME EMPLOYMENT</span>
+        </div>
+
+        <!-- Heading -->
+        <div class="flex flex-col gap-3 max-w-3xl">
+            <h2 class="font-grunge text-64 sm:text-80 md:text-96 uppercase tracking-tight text-[#1A1917] leading-none">
+                OPEN TO WORK
+            </h2>
+            <p class="font-mono text-15 md:text-17 text-[#3D3A34] leading-relaxed max-w-2xl mx-auto">
+                Seeking to join as a Technical Support Engineer, Python Developer, or QA Tester. Ready to apply technical fundamentals, analytical thinking, and customer-focused communication to resolve issues and deliver great experiences.
+            </p>
+        </div>
+
+        <!-- Target Roles Matrix -->
+        <div class="w-full max-w-4xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {
+                targetRoles.map((role) => (
+                    <div class="p-4 border-2 border-[#1A1917]/15 bg-[#F5F3ED] text-left flex flex-col justify-between group hover:border-[#E43D12] transition-all">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-20">{role.icon}</span>
+                            <span class="font-mono text-10 text-[#57544D] border border-[#1A1917]/20 px-2 py-0.5 uppercase font-semibold">
+                                {role.type}
+                            </span>
+                        </div>
+                        <h4 class="font-grunge text-22 text-[#1A1917] uppercase tracking-wide group-hover:underline transition-colors">
+                            {role.title}
+                        </h4>
+                    </div>
+                ))
+            }
+        </div>
+
+        <!-- Action Buttons (No Hire Me) -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+            <a 
+                href="/resume.pdf" 
+                target="_blank"
+                class="font-grunge text-22 px-7 py-3 border-2 border-[#1A1917] bg-transparent text-[#1A1917] hover:bg-[#1A1917] hover:text-[#EBE9E1] uppercase tracking-wider transition-all flex items-center gap-2"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                View Resume
+            </a>
+            <a 
+                href="/resume.pdf" 
+                download="V_Mathan_Raj_Resume.pdf"
+                class="font-grunge text-22 px-7 py-3 border-2 border-[#E43D12] bg-[#E43D12] text-[#EBE9E1] hover:opacity-90 uppercase tracking-wider transition-all flex items-center gap-2 shadow-accent"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                Download Resume
+            </a>
+            <a 
+                href="#contact" 
+                class="font-grunge text-22 px-7 py-3 border-2 border-[#1A1917]/30 bg-[#EBE9E1] text-[#1A1917] hover:border-[#1A1917] uppercase tracking-wider transition-all"
+            >
+                Contact Me
+            </a>
+        </div>
+    </Container>
+</section>

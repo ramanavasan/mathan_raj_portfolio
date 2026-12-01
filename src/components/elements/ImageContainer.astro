@@ -1,0 +1,24 @@
+---
+// assets 
+import { Image } from "astro:assets";
+import barCode from "../../assets/ui/barcode.svg";
+
+const { src, alt, class: className } = Astro.props;
+---
+<div class:list={["flex flex-col items-end gap-2 w-full h-full relative group", className]}>
+    <div class="flex items-center justify-end w-full">
+        <Image src={barCode} alt="Bar Code" loading="eager" class="h-6 w-auto opacity-85"/>
+    </div>
+    <div class="p-3 sm:p-4 border-2 border-[#1A1917] bg-[#F5F3ED] w-full h-full transition-all duration-300">
+        <div class="relative w-full h-full overflow-hidden bg-[#E2DFD5]">
+            <Image 
+                src={src} 
+                alt={alt} 
+                loading="eager" 
+                class="w-full h-full object-cover object-top grayscale contrast-125 transition-transform duration-500 group-hover:scale-105 group-hover:grayscale-0" 
+                widths={[300, 450, 700, 1100, src.width]}
+                sizes={`(max-width: 320px) 300px, (max-width: 480px) 450px, (max-width: 768px) 700px, (max-width: 1200px) 1100px, ${src.width}px`}
+            />
+        </div>
+    </div>
+</div>

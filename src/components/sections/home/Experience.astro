@@ -1,0 +1,101 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+
+const responsibilities = [
+    "Designed wireframes and interactive, user-friendly prototypes using Figma.",
+    "Conducted user research and usability testing.",
+    "Developed responsive layouts following modern UI/UX principles.",
+    "Collaborated with mentors to refine designs based on feedback.",
+    "Gained hands-on exposure to real-world UI/UX workflows.",
+];
+---
+
+<section id="experience" class="py-12 border-t border-[#1A1917]/15">
+    <Container variant={"xl"} class="flex flex-col gap-12">
+        <!-- Section Header -->
+        <div class="flex flex-col items-center text-center gap-2">
+            <span class="font-mono text-12 uppercase tracking-widest text-[#57544D] font-semibold">
+                04 // Practical Exposure
+            </span>
+            <Heading tagName="h2" tagSize="h2">
+                Internship Experience
+            </Heading>
+            <div class="w-16 h-1 bg-[#E43D12] mt-2"></div>
+            <p class="font-mono text-14 text-[#57544D] max-w-xl mt-2">
+                Real-world industry exposure designing intuitive digital
+                interfaces and applying human-centered design principles.
+            </p>
+        </div>
+
+        <!-- Experience Timeline Card -->
+        <div class="max-w-4xl mx-auto w-full">
+            <div class="relative pl-8 md:pl-12 border-l-2 border-[#1A1917]/25 flex flex-col gap-8">
+                <!-- Timeline Marker -->
+                <div class="absolute -left-[11px] top-0 w-5 h-5 rounded-full border-2 border-[#E43D12] bg-[#EBE9E1] flex items-center justify-center">
+                    <span class="w-2 h-2 rounded-full bg-[#E43D12]"></span>
+                </div>
+
+                <!-- Main Experience Box -->
+                <div class="p-6 md:p-8 border-2 border-[#1A1917]/20 bg-[#F5F3ED] relative group hover:border-[#1A1917] transition-all">
+                    <!-- Tech tags header -->
+                    <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-[#1A1917]/10 mb-6 font-mono text-12">
+                        <div>
+                            <span class="text-[#1A1917] uppercase font-bold tracking-wider block text-14">
+                                JESTECH
+                            </span>
+                            <span class="text-[#57544D]">
+                                Design Studio &amp; Tech Services
+                            </span>
+                        </div>
+                        <div class="px-3 py-1 bg-[#EBE9E1] border border-[#1A1917]/20 text-[#1A1917] font-semibold uppercase">
+                            Internship
+                        </div>
+                    </div>
+
+                    <!-- Role Title -->
+                    <h3 class="font-grunge text-28 md:text-36 text-[#1A1917] uppercase tracking-wide mb-4">
+                        UI/UX Design Intern
+                    </h3>
+
+                    <!-- Responsibilities -->
+                    <div class="flex flex-col gap-3 font-mono text-14 text-[#3D3A34]">
+                        <span class="text-12 uppercase text-[#57544D] font-bold tracking-wider">
+                            Key Contributions &amp; Responsibilities:
+                        </span>
+                        <ul class="flex flex-col gap-2.5">
+                            {responsibilities.map((resp) => (
+                                <li class="flex items-start gap-3">
+                                    <span class="text-accent font-bold shrink-0 mt-0.5">
+                                        ▹
+                                    </span>
+                                    <span class="text-[#2C2A26] leading-relaxed">
+                                        {resp}
+                                    </span>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+
+                    <!-- Tools badge -->
+                    <div class="mt-6 pt-4 border-t border-[#1A1917]/10 flex flex-wrap items-center gap-2 font-mono text-12">
+                        <span class="text-[#57544D] mr-2">Tools Applied:</span>
+                        <span class="px-2.5 py-1 border border-[#1A1917]/20 bg-[#EBE9E1] text-[#1A1917] font-medium">
+                            Figma
+                        </span>
+                        <span class="px-2.5 py-1 border border-[#1A1917]/20 bg-[#EBE9E1] text-[#1A1917] font-medium">
+                            Wireframing
+                        </span>
+                        <span class="px-2.5 py-1 border border-[#1A1917]/20 bg-[#EBE9E1] text-[#1A1917] font-medium">
+                            Prototyping
+                        </span>
+                        <span class="px-2.5 py-1 border border-[#1A1917]/20 bg-[#EBE9E1] text-[#1A1917] font-medium">
+                            Usability Testing
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </Container>
+</section>

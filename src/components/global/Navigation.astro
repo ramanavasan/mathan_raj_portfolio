@@ -1,0 +1,146 @@
+---
+const navItems = [
+    { title: "Home", href: "/#home", id: "home", icon: "home" },
+    { title: "About", href: "/#about", id: "about", icon: "user" },
+    { title: "Skills", href: "/#skills", id: "skills", icon: "file" },
+    { title: "Projects", href: "/#projects", id: "projects", icon: "image" },
+    { title: "Experience", href: "/#experience", id: "experience", icon: "briefcase" },
+    { title: "Education", href: "/#education", id: "education", icon: "academic" },
+    { title: "Contact", href: "/#contact", id: "contact", icon: "mail" }
+];
+---
+
+<!-- Top Header with Brand & Status -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-[#EBE9E1]/90 backdrop-blur-md border-b border-[#1A1917]/10" id="site-header">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/#home" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 border-2 border-[#1A1917] bg-[#EBE9E1] flex items-center justify-center font-grunge text-22 text-[#1A1917] group-hover:bg-[#E43D12] group-hover:border-[#E43D12] group-hover:text-[#EBE9E1] transition-all">
+                MR
+            </div>
+            <div class="flex flex-col">
+                <span class="font-grunge text-20 text-[#1A1917] tracking-wider">V. MATHAN RAJ</span>
+                <span class="font-mono text-11 flex items-center gap-1.5 font-semibold text-accent">
+                    <span class="w-2 h-2 rounded-full animate-ping" style="background-color: var(--color-accent);"></span>
+                    <span class="w-2 h-2 rounded-full -ml-3.5" style="background-color: var(--color-accent);"></span>
+                    OPEN TO WORK
+                </span>
+            </div>
+        </a>
+
+        <!-- Header Right: Location -->
+        <div class="flex items-center gap-3 md:gap-5">
+            <!-- Location indicator on top right -->
+            <div class="hidden lg:flex items-center gap-2 font-mono text-12 text-[#57544D]">
+                <span>📍 Madurai, TN</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Vertical Floating Navigation in Middle of Screen -->
+<aside class="fixed right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 flex flex-col items-center gap-3 p-2 bg-[#F5F3ED]/90 backdrop-blur-xl border border-[#1A1917]/15 rounded-full shadow-lg">
+    {
+        navItems.map((item) => (
+            <a 
+                href={item.href}
+                data-nav-id={item.id}
+                aria-label={item.title}
+                class="group relative w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center transition-all duration-300 nav-circle bg-[#1A1917]/8 text-[#57544D] hover:bg-[#1A1917]/15 hover:text-[#1A1917]"
+            >
+                {item.icon === "home" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                )}
+                {item.icon === "user" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                )}
+                {item.icon === "file" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                )}
+                {item.icon === "image" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+                        <circle cx="9" cy="9" r="2"/>
+                        <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+                    </svg>
+                )}
+                {item.icon === "briefcase" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    </svg>
+                )}
+                {item.icon === "academic" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                )}
+                {item.icon === "mail" && (
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                )}
+
+                <!-- Floating Tooltip Label on Left -->
+                <span class="absolute right-14 font-mono text-12 font-bold px-2.5 py-1 bg-[#1A1917] text-[#EBE9E1] border border-[#1A1917] rounded whitespace-nowrap opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200">
+                    {item.title}
+                </span>
+            </a>
+        ))
+    }
+</aside>
+
+<script>
+    const navCircles = document.querySelectorAll('.nav-circle');
+    const sections = document.querySelectorAll('section[id]');
+
+    function updateActiveNav() {
+        let current = 'home';
+        const scrollY = window.pageYOffset;
+
+        sections.forEach((section) => {
+            const sectionHeight = (section as HTMLElement).offsetHeight;
+            const sectionTop = (section as HTMLElement).offsetTop - 180;
+            const sectionId = section.getAttribute('id') || '';
+
+            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                current = sectionId;
+            }
+        });
+
+        navCircles.forEach((circle) => {
+            const navId = circle.getAttribute('data-nav-id');
+            const el = circle as HTMLElement;
+            if (navId === current) {
+                el.style.backgroundColor = 'var(--color-accent)';
+                el.style.color = 'var(--color-accent-contrast)';
+                el.style.boxShadow = '0 4px 14px var(--color-accent-glow)';
+                el.classList.add('scale-110');
+                el.classList.remove('bg-[#1A1917]/8', 'text-[#57544D]');
+            } else {
+                el.style.backgroundColor = '';
+                el.style.color = '';
+                el.style.boxShadow = '';
+                el.classList.remove('scale-110');
+                el.classList.add('bg-[#1A1917]/8', 'text-[#57544D]');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', updateActiveNav);
+    window.addEventListener('DOMContentLoaded', updateActiveNav);
+    updateActiveNav();
+</script>

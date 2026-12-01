@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#080B14"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" stroke="#3685FF" stroke-opacity="0.4" stroke-width="4"/>
+  <!-- Code brackets & MR -->
+  <path d="M34 42L18 64L34 86" stroke="#3685FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94 42L110 64L94 86" stroke="#8B5CF6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- MR monogram -->
+  <text x="64" y="74" fill="#F5F7FF" font-family="'JetBrains Mono', monospace" font-size="34" font-weight="900" text-anchor="middle" letter-spacing="1">MR</text>
+  <circle cx="98" cy="30" r="5" fill="#10B981" />
+</svg>

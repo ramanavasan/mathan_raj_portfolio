@@ -1,0 +1,42 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+interface Props extends HTMLAttributes<"a"> {
+    href: string;
+    variant: "inline" | "button" | "button-outline" | "button-primary" | "nav";
+    newWindow?: boolean;
+}
+
+const {
+    href,
+    variant,
+    newWindow = false,
+    class: className,
+    ...rest
+} = Astro.props;
+
+// common styling for all link variants
+const baseStyle =
+    "transition-all duration-300 inline-flex items-center justify-center cursor-pointer";
+
+// styling for each variant
+const variantStyle = {
+    inline: "font-mono font-medium text-accent hover:text-base-900 underline underline-offset-4 decoration-[#E43D12]/50 hover:decoration-[#EBE9E1]",
+    button: "font-grunge px-6 py-2.5 border-2 border-base-900 bg-transparent text-base-900 hover:bg-base-900 hover:text-base-100 text-22 uppercase tracking-wider shadow-sm active:scale-95",
+    "button-primary":
+        "font-grunge px-6 py-2.5 border-2 border-accent bg-accent text-accent-contrast hover:opacity-90 text-22 uppercase tracking-wider shadow-accent active:scale-95",
+    "button-outline":
+        "font-grunge px-6 py-2.5 border-2 border-accent/60 bg-base-300/60 backdrop-blur-sm text-base-900 hover:border-accent hover:bg-[#E43D12]/15 text-22 uppercase tracking-wider active:scale-95",
+    nav: "font-grunge text-base-700 hover:text-base-900 hover:text-accent text-20 uppercase tracking-wider relative group",
+};
+---
+
+<a
+    href={href}
+    class:list={[baseStyle, variantStyle[variant], className]}
+    target={newWindow ? "_blank" : undefined}
+    rel={newWindow ? "noopener noreferrer" : undefined}
+    {...rest}
+>
+    <slot />
+</a>

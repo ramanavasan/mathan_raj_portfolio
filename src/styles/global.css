@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@plugin "tailwindcss-noise";
+
+@theme {
+    /* MINIMAL WARM OFF-WHITE & VERMILION PALETTE */
+    --color-base-100: #EBE9E1; /* Warm off-white background */
+    --color-base-200: #F5F3ED; /* Soft card surface */
+    --color-base-300: #FFFFFF; /* Elevated surface */
+    --color-base-400: #D8D5CB; /* Subtle border */
+    --color-base-500: #B8B4A8; /* Border */
+    --color-base-600: #736F66; /* Muted text */
+    --color-base-700: #57544D; /* Secondary text */
+    --color-base-800: #2C2A26; /* Sub-headings */
+    --color-base-900: #1A1917; /* Primary ink */
+
+    /* FIXED ACCENT PALETTE */
+    --color-accent: #E43D12;
+    --color-accent-contrast: #EBE9E1;
+    --color-accent-glow: rgba(228, 61, 18, 0.25);
+    --color-accent-border: #E43D12;
+    --color-accent-bg: rgba(228, 61, 18, 0.10);
+    --color-offwhite: #EBE9E1;
+
+    /* FONTS */
+    --font-grunge: var(--font-grunge);
+    --font-mono: var(--font-mono);
+
+    /* TEXT SIZES */
+    --text-216: 13.5rem;
+    --text-128: 8rem;
+    --text-96: 6rem;
+    --text-80: 5rem;
+    --text-64: 4rem;
+    --text-48: 3rem;
+    --text-40: 2.5rem;
+    --text-32: 2rem;
+    --text-24: 1.5rem;
+    --text-20: 1.25rem;
+    --text-16: 1rem;
+    --text-12: 0.75rem;
+
+    /* BREAKPOINTS */
+    --breakpoint-xsm: 320px;
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1200px;
+    --breakpoint-xl: 1440px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EBE9E1;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7C3B7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E43D12;
+}
+
+/* Text selection */
+::selection {
+  background-color: #E43D12;
+  color: #EBE9E1;
+}
+
+/* FIXED ACCENT PALETTE */
+:root {
+  --color-accent: #E43D12;
+  --color-accent-contrast: #EBE9E1;
+  --color-accent-glow: rgba(228, 61, 18, 0.25);
+  --color-accent-border: #E43D12;
+  --color-accent-bg: rgba(228, 61, 18, 0.10);
+}
+
+/* Dynamic Accent Utility Classes */
+.text-accent {
+  color: var(--color-accent) !important;
+}
+.bg-accent {
+  background-color: var(--color-accent) !important;
+  color: var(--color-accent-contrast) !important;
+}
+.border-accent {
+  border-color: var(--color-accent) !important;
+}
+.border-accent-border {
+  border-color: var(--color-accent-border) !important;
+}
+.shadow-accent {
+  box-shadow: 0 0 15px var(--color-accent-glow) !important;
+}
+.hover-bg-accent:hover {
+  background-color: var(--color-accent) !important;
+  color: var(--color-accent-contrast) !important;
+  border-color: var(--color-accent) !important;
+}
+.hover-text-accent:hover {
+  color: var(--color-accent) !important;
+}
+.hover-border-accent:hover {
+  border-color: var(--color-accent) !important;
+}

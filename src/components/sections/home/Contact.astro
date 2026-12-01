@@ -1,0 +1,65 @@
+---
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+
+const contactChannels = [
+    {
+        label: "Direct Email",
+        value: "mathanraj9351@gmail.com",
+        href: "mailto:mathanraj9351@gmail.com",
+        icon: "✉",
+        action: "Send Email"
+    },
+    {
+        label: "Phone / WhatsApp",
+        value: "+91 8056737447",
+        href: "tel:+918056737447",
+        icon: "☎",
+        action: "Call Direct"
+    },
+    {
+        label: "Location",
+        value: "Madurai, Tamil Nadu, India",
+        href: "https://maps.google.com/?q=Madurai,Tamil+Nadu,India",
+        icon: "📍",
+        action: "View Map"
+    }
+];
+---
+
+<section id="contact" class="py-16 border-t border-[#1A1917]/15">
+    <Container variant={'xl'} class="flex flex-col items-center gap-10">
+        <div class="flex flex-col items-center text-center gap-2">
+            <span class="font-mono text-12 uppercase tracking-widest text-[#57544D] font-semibold">06 // Get In Touch</span>
+            <Heading tagName="h2" tagSize="h2">Contact Me</Heading>
+            <div class="w-16 h-1 bg-[#E43D12] mt-2"></div>
+            <p class="font-mono text-14 text-[#57544D] max-w-xl mt-2 text-center">
+                Feel free to reach out directly through email, phone, or location below.
+            </p>
+        </div>
+
+        <div class="w-full max-w-2xl flex flex-col gap-5">
+            {
+                contactChannels.map((item) => (
+                    <div class="p-5 border-2 border-[#1A1917]/15 bg-[#F5F3ED] flex items-center justify-between gap-4 group hover:border-[#1A1917] transition-all">
+                        <div class="flex items-center gap-4">
+                            <span class="text-24">{item.icon}</span>
+                            <div class="flex flex-col">
+                                <span class="font-mono text-11 text-[#736F66] uppercase tracking-wider">{item.label}</span>
+                                <a href={item.href} class="font-mono text-15 md:text-16 font-semibold text-[#1A1917] hover:text-[#E43D12] hover:underline transition-colors break-all">
+                                    {item.value}
+                                </a>
+                            </div>
+                        </div>
+                        <a 
+                            href={item.href} 
+                            class="font-mono text-12 font-bold px-4 py-2 border border-[#1A1917]/40 text-[#1A1917] hover:bg-[#E43D12] hover:border-[#E43D12] hover:text-[#EBE9E1] uppercase tracking-wider transition-all"
+                        >
+                            {item.action} ↗
+                        </a>
+                    </div>
+                ))
+            }
+        </div>
+    </Container>
+</section>

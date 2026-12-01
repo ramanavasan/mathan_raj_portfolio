@@ -1,0 +1,101 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+
+const skillCategories = [
+    {
+        category: "Programming Languages",
+        skills: ["Python"],
+    },
+    {
+        category: "Web Technologies",
+        skills: ["HTML", "CSS"],
+    },
+    {
+        category: "Databases",
+        skills: ["SQL", "MongoDB"],
+    },
+    {
+        category: "Software Testing",
+        skills: ["Manual Testing", "Test Case Design", "Bug Reporting"],
+    },
+    {
+        category: "Design Tools",
+        skills: ["Figma", "UI/UX Design Fundamentals"],
+    },
+    {
+        category: "Development Tools",
+        skills: ["VS Code", "Git"],
+    },
+    {
+        category: "Soft Skills",
+        skills: [
+            "Communication",
+            "Problem Solving",
+            "Critical Thinking",
+            "Team Collaboration",
+        ],
+        fullWidth: true,
+    },
+];
+---
+
+<section id="skills" class="py-12 border-t border-[#1A1917]/15">
+    <Container variant={"xl"} class="flex flex-col gap-12">
+        <!-- Section Header -->
+        <div class="flex flex-col items-center text-center gap-2">
+            <span class="font-mono text-12 uppercase tracking-widest text-[#57544D] font-semibold">
+                02 // Capabilities
+            </span>
+            <Heading tagName="h2" tagSize="h2">
+                Technical Skills
+            </Heading>
+            <div class="w-16 h-1 bg-[#E43D12] mt-2"></div>
+            <p class="font-mono text-14 text-[#57544D] max-w-xl mt-2">
+                Verified hands-on knowledge in programming, databases, manual
+                testing, UI/UX workflows, and developer tools.
+            </p>
+        </div>
+
+        <!-- Skills Category Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {skillCategories.map((cat, idx) => (
+                <div
+                    class:list={[
+                        "p-6 border-2 border-[#1A1917]/15 bg-[#F5F3ED] transition-all duration-300 hover:border-[#E43D12] group flex flex-col justify-between",
+                        cat.fullWidth ? "lg:col-span-3 md:col-span-2" : "",
+                    ]}
+                >
+                    <div>
+                        <!-- Header with category title & index -->
+                        <div class="flex items-center justify-between pb-3 border-b border-[#1A1917]/10 mb-4">
+                            <span class="font-mono text-12 text-[#736F66] font-bold">
+                                0{idx + 1}
+                            </span>
+                            <span class="font-grunge text-20 uppercase tracking-wider text-[#1A1917]">
+                                {cat.category}
+                            </span>
+                        </div>
+
+                        <!-- Skill Badges -->
+                        <div class="flex flex-wrap gap-2.5">
+                            {cat.skills.map((skill) => (
+                                <div class="flex items-center gap-2 px-3.5 py-2 border border-[#1A1917]/15 bg-[#EBE9E1] font-mono text-13 text-[#1A1917] group-hover:border-[#1A1917]/35 transition-colors">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-[#E43D12]"></span>
+                                    <span class="font-medium">{skill}</span>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+
+                    <!-- Technical indicator footer -->
+                    <div class="mt-5 pt-3 border-t border-[#1A1917]/10 flex items-center justify-between font-mono text-11 text-[#736F66]">
+                        <span>ACQUIRED &amp; APPLIED</span>
+                        <span class="text-accent font-bold">● ACTIVE</span>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </Container>
+</section>

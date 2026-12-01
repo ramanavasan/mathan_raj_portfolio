@@ -1,0 +1,111 @@
+---
+// components
+import Container from "../../elements/Container.astro";
+import Heading from "../../elements/Heading.astro";
+import ImageContainer from "../../elements/ImageContainer.astro";
+
+// assets - Mathan Raj's photo (2nd image for about section)
+import mathanImg from "../../../assets/images/about_mathan.jpg";
+---
+
+<section id="about" class="py-12 border-t border-[#1A1917]/15">
+    <Container variant={'xl'} class="flex flex-col gap-12">
+        <!-- Section Header -->
+        <div class="flex flex-col items-center text-center gap-2">
+            <span class="font-mono text-12 uppercase tracking-widest text-[#57544D] font-semibold">01 // Profile &amp; Goals</span>
+            <Heading tagName="h2" tagSize="h2">About Me</Heading>
+            <div class="w-16 h-1 mt-2" style="background-color: var(--color-accent);"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left: Visual Card with stats -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+                <div class="w-full aspect-[4/5] max-w-md mx-auto">
+                    <ImageContainer src={mathanImg} alt="V. Mathan Raj - Profile" />
+                </div>
+
+                <!-- Languages Card -->
+                <div class="p-5 border-2 border-[#1A1917]/20 bg-[#F5F3ED]">
+                    <h4 class="font-grunge text-20 text-[#1A1917] uppercase tracking-wider mb-3 flex items-center gap-2">
+                        <span class="w-2 h-2 inline-block" style="background-color: var(--color-accent);"></span>
+                        Languages
+                    </h4>
+                    <div class="flex gap-4">
+                        <div class="flex-1 p-3 border border-[#1A1917]/15 bg-[#EBE9E1] text-center font-mono">
+                            <span class="text-11 text-[#57544D] block uppercase">Language 01</span>
+                            <span class="text-16 font-bold text-[#1A1917]">Tamil</span>
+                        </div>
+                        <div class="flex-1 p-3 border border-[#1A1917]/15 bg-[#EBE9E1] text-center font-mono">
+                            <span class="text-11 text-[#57544D] block uppercase">Language 02</span>
+                            <span class="text-16 font-bold text-[#1A1917]">English</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Content & Objective -->
+            <div class="lg:col-span-7 flex flex-col gap-8">
+                <!-- Main Introduction -->
+                <div class="p-6 md:p-8 border-2 border-[#1A1917]/20 bg-[#F5F3ED] relative">
+                    <span class="font-mono text-11 text-[#E43D12] uppercase tracking-widest block mb-3 font-semibold">
+                        Professional Background
+                    </span>
+                    <p class="font-mono text-15 md:text-16 text-[#1A1917] leading-relaxed mb-4">
+                        B.Sc Computer Science graduate with hands-on internship experience in UI/UX design and project experience building AI-powered applications using Python, SQL, and MongoDB.
+                    </p>
+                    <p class="font-mono text-14 md:text-15 text-[#3D3A34] leading-relaxed mb-4">
+                        Skilled in manual testing, troubleshooting, and problem-solving, with strong communication and team-collaboration abilities. Knowledgeable in Python programming, database management, test case design, and responsive design workflows.
+                    </p>
+                    <p class="font-mono text-14 md:text-15 text-[#1A1917] font-semibold leading-relaxed">
+                        Seeking to join Zoho as a Technical Support Engineer, applying strong technical fundamentals, analytical thinking, and customer-focused communication to resolve issues efficiently and deliver a great customer experience.
+                    </p>
+                </div>
+
+                <!-- Career Objective Block -->
+                <div class="p-6 border-l-4 bg-[#F5F3ED] border border-[#1A1917]/15" style="border-left-color: var(--color-accent);">
+                    <span class="font-mono text-11 text-[#57544D] uppercase tracking-widest block mb-2 font-semibold">
+                        Career Objective
+                    </span>
+                    <h3 class="font-grunge text-24 text-[#1A1917] uppercase tracking-wide mb-3">
+                        Mission &amp; Professional Goal
+                    </h3>
+                    <p class="font-mono text-14 md:text-15 text-[#2C2A26] italic leading-relaxed">
+                        "B.Sc Computer Science graduate with hands-on internship experience in UI/UX design and project experience building AI-powered applications using Python, SQL, and MongoDB. Skilled in manual testing, troubleshooting, and problem-solving, with strong communication and team-collaboration abilities. Seeking to join Zoho as a Technical Support Engineer, applying strong technical fundamentals, analytical thinking, and customer-focused communication to resolve issues efficiently and deliver a great customer experience."
+                    </p>
+                </div>
+
+                <!-- Key Info Checklist -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-13">
+                    <div class="flex items-start gap-3 p-3.5 border border-[#1A1917]/15 bg-[#F5F3ED]">
+                        <span class="text-accent font-bold">✔</span>
+                        <div>
+                            <span class="text-[#736F66] block text-11 uppercase">Target Role</span>
+                            <span class="text-[#1A1917] font-semibold">Technical Support Engineer / Python / QA</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3.5 border border-[#1A1917]/15 bg-[#F5F3ED]">
+                        <span class="text-accent font-bold">✔</span>
+                        <div>
+                            <span class="text-[#736F66] block text-11 uppercase">Education</span>
+                            <span class="text-[#1A1917] font-semibold">B.Sc Computer Science (2026, 6.9 CGPA)</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3.5 border border-[#1A1917]/15 bg-[#F5F3ED]">
+                        <span class="text-accent font-bold">✔</span>
+                        <div>
+                            <span class="text-[#736F66] block text-11 uppercase">Internship Experience</span>
+                            <span class="text-[#1A1917] font-semibold">UI/UX Design Intern @ JESTECH</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3.5 border border-[#1A1917]/15 bg-[#F5F3ED]">
+                        <span class="text-accent font-bold">✔</span>
+                        <div>
+                            <span class="text-[#736F66] block text-11 uppercase">Location</span>
+                            <span class="text-[#1A1917] font-semibold">Madurai, Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </Container>
+</section>
